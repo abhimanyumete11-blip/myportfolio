@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: abhimanyu-portfolio
+    runtime: node
+    plan: free
+    buildCommand: echo "No build step needed"
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: FORMSPREE_URL
+        sync: false

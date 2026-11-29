@@ -1,0 +1,16 @@
+{
+  "name": "abhimanyu-mete-portfolio",
+  "version": "1.0.0",
+  "description": "Personal developer portfolio of Abhimanyu Mete - Aspiring Full Stack Developer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["portfolio", "full-stack", "developer"],
+  "author": "Abhimanyu Mete",
+  "license": "MIT"
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Abhimanyu Mete</title>
+  <meta name="description" content="Contact Abhimanyu Mete about Full Stack Developer internships.">
+  <meta name="keywords" content="Abhimanyu Mete, Full Stack Developer, portfolio, web developer, HTML, CSS, JavaScript, React, Python, SQL, internship, University of Mumbai">
+  <meta name="author" content="Abhimanyu Mete">
+  <meta name="theme-color" content="#070b1a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact | Abhimanyu Mete">
+  <meta property="og:description" content="IT engineering student building full stack web applications. Open to Full Stack Developer internships.">
+  <meta property="og:image" content="/assets/profile-placeholder.svg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Abhimanyu Mete","jobTitle":"Aspiring Full Stack Developer","alumniOf":{"@type":"CollegeOrUniversity","name":"University of Mumbai"}}
+  </script>
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <header class="navbar" id="navbar">
+    <nav class="container nav-inner" aria-label="Main navigation">
+      <a href="index.html" class="logo" aria-label="Abhimanyu Mete - home">ABHIMANYU<span>.</span></a>
+      <div class="nav-right"><button class="theme-toggle" id="theme-toggle" aria-label="Switch light/dark theme"><span class="sun">&#9728;</span><span class="moon">&#9790;</span></button><button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="nav-links"><li><a href="index.html" class="nav-link">Home</a></li><li><a href="about.html" class="nav-link">About</a></li><li><a href="projects.html" class="nav-link">Projects</a></li><li><a href="certificates.html" class="nav-link">Certificates</a></li>
+        <li><a href="contact.html" class="nav-link nav-cta">Hire Me</a></li>
+      </ul></div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero"><div class="container reveal"><p class="eyebrow">Let's talk</p><h1>HIRE <span class="gradient-text">ME</span></h1><p class="page-sub">Open to Full Stack Developer internships. Send a message and I will reply.</p></div></section>
+<section id="contact" class="section tight">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p>I'm looking for Full Stack Developer internships. If you have an opportunity or a question,
+              send me a message and I'll get back to you.</p>
+            <ul class="contact-list">
+              <li><span class="c-label">Email</span><a href="#" data-link="email" data-email-text>your.email@example.com</a></li>
+              <li><span class="c-label">LinkedIn</span><a href="#" data-link="linkedin" target="_blank" rel="noopener noreferrer">View profile</a></li>
+              <li><span class="c-label">GitHub</span><a href="#" data-link="github" target="_blank" rel="noopener noreferrer">View profile</a></li>
+            </ul>
+          </div>
+          <form id="contact-form" class="contact-form reveal" novalidate>
+            <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="100"><small class="error" data-error-for="name"></small></div>
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="150"><small class="error" data-error-for="email"></small></div>
+            <div class="field"><label for="subject">Subject</label><input id="subject" name="subject" type="text" required minlength="3" maxlength="150"><small class="error" data-error-for="subject"></small></div>
+            <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required minlength="10" maxlength="3000"></textarea><small class="error" data-error-for="message"></small></div>
+            <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button type="submit" class="btn btn-primary btn-block" id="submit-btn">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><p class="foot-brand">ABHIMANYU<span>.</span></p><p class="muted">LEARNING. BUILDING. READY TO CONTRIBUTE.</p><p class="muted small">&copy; <span id="year"></span> Abhimanyu Mete</p></div>
+      <ul class="foot-links">
+        <li><a href="#" data-link="github" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="#" data-link="linkedin" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="#" data-link="email">Email</a></li>
+        <li><a href="assets/resume.pdf" data-resume target="_blank" rel="noopener">Resume</a></li>
+      </ul>
+    </div>
+  </footer>
+  <button class="to-top" id="to-top" aria-label="Back to top">&#8593;</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+  </body>
+</html>
