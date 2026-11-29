@@ -8,7 +8,7 @@ window.SITE_CONFIG = {
   github: "https://github.com/abhimanyumete11-blip",           // TODO: your GitHub profile URL
 
   // E-commerce project. Leave a value as "" and its button/image is hidden automatically.
-  projectRepo: "https://github.com/abhimanyumete11-blip/shopeasy"
+  projectRepo: "https://github.com/abhimanyumete11-blip/shopeasy",
   projectDemo: "https://shopeasy-xnct.onrender.com",   // Live demo URL, e.g. "https://your-demo.onrender.com"
   projectImage: "assets/project-ecommerce.png",  // Screenshot path, e.g. "assets/project-ecommerce.png" (put the file in public/assets/)
 
@@ -29,6 +29,6 @@ window.SITE_CONFIG = {
     issuer: "Simplilearn SkillUP",
     date: "18 October 2026",
     description: "Certificate of Completion. Certificate code: 10909023",
-    link: "assets/simplilearn-ml-algorithms.jpg"
+    link: "assets/simplilearn-ml-algorithms.png"
   }]
 };
