@@ -80,7 +80,7 @@ function serveStatic(req, res) {
     const headers = {
       "Content-Type": MIME[ext] || "application/octet-stream",
       "Content-Length": stat.size,
-      "Cache-Control": ext === ".html" ? "no-cache" : "public, max-age=3600",
+      "Cache-Control": [".html", ".js", ".css"].includes(ext) ? "no-cache" : "public, max-age=3600",
     };
     if (ext === ".pdf") headers["Content-Disposition"] = 'inline; filename="' + path.basename(filePath) + '"';
     res.writeHead(200, { ...SECURITY_HEADERS, ...headers });
