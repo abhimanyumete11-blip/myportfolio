@@ -8,9 +8,9 @@ window.SITE_CONFIG = {
   github: "https://github.com/abhimanyumete11-blip",           // TODO: your GitHub profile URL
 
   // E-commerce project. Leave a value as "" and its button/image is hidden automatically.
-  projectRepo: "",   // GitHub repository URL, e.g. "https://github.com/abhimanyumete11-blip/repo-name"
+  projectRepo: "https://github.com/abhimanyumete11-blip/shopeasy"
   projectDemo: "https://shopeasy-xnct.onrender.com",   // Live demo URL, e.g. "https://your-demo.onrender.com"
-  projectImage: "",  // Screenshot path, e.g. "assets/project-ecommerce.png" (put the file in public/assets/)
+  projectImage: "assets/project-ecommerce.png",  // Screenshot path, e.g. "assets/project-ecommerce.png" (put the file in public/assets/)
 
   // Resume file (replace public/assets/resume.pdf with your own PDF)
   resume: "",   // Leave empty to hide all resume buttons. When ready, put your PDF in assets/ and set e.g. "assets/resume.pdf"
